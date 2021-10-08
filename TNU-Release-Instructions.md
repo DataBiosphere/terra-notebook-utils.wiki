@@ -1,3 +1,5 @@
+1. Set up your ~/.pypirc file.
+
 1. Create a fresh clone:
 
         git clone https://github.com/DataBiosphere/terra-notebook-utils.git
@@ -10,10 +12,10 @@
 
 1. **PyPI** - **WARNING**: This step cannot be redone!  First make sure that the proper credentials are in `~/.pypirc`, then:
 
+        pip install .
         pip install -U pip setuptools
         pip install setuptools wheel twine --upgrade
-        python setup.py egg_info sdist bdist_egg upload
-        python setup.py bdist_wheel
+        python setup.py bdist_wheel sdist
         twine upload dist/*whl
 
 1. On GitHub create a release pointing to this tag. Include release notes giving an overview of bug fixes and new features in this release. Use the number of commits to `master` since the last release to see the changes. Note contributors.
